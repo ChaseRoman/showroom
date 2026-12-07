@@ -349,4 +349,61 @@ window.SHOWROOM_OFFICIAL["suv-3row"] = {
     ],
     notes: "AWD trims tow 3,500 lbs, or 5,000 lbs with a weight-distributing hitch. 3rd-row legroom is 32.0 in with captain's chairs.",
   },
+  "lincoln-aviator": {
+    year: 2027, checked: "2026-12-07",
+    sources: ["https://www.lincoln.com/luxury-suvs/aviator/2027/models/premiere", "https://www.lincoln.com/luxury-suvs/aviator/2027/models/reserve", "https://www.lincoln.com/luxury-suvs/aviator/2027/models/black-label"],
+    dims: { length: 199.7, legroom3: 29.2, cargo3: 16.5, cargo2: 39.9, cargoMax: 75.9 },
+    warranty: [4, 6],
+    colors: ["Infinite Black", "Pristine White", "Avalanche Gray", "Asher Gray", "Ruby Red", "Whisper Blue", "Cenote Green", "Harbor Gray", "Crystal White", "Red Carpet"],
+    images: {
+      exterior: ["https://www.assets.lincoln.com/adobe/assets/urn:aaid:aem:13853058-1460-435d-91c7-1f70d5d01d94/as/_DSC0091.webp?max-quality=75&crop-names=1_21x9&width=2048", "https://www.assets.lincoln.com/adobe/assets/urn:aaid:aem:5b0dbbbd-bf9b-45d1-9ecc-e8ef0fd1b8d4/as/27-AVI-PerfBackup.webp?max-quality=75&crop-names=1_21x9&width=2048"],
+      interior: ["https://www.assets.lincoln.com/adobe/assets/urn:aaid:aem:7724285a-d3a0-429e-988b-0bb634590397/as/27_LCN_AVI_64168.webp?max-quality=75&crop-names=1_16x7&width=2048", "https://www.assets.lincoln.com/adobe/assets/urn:aaid:aem:1e134072-8b39-429c-ba04-f34a8f3f6797/as/27_LCN_AVI_66015_res.webp?max-quality=75&crop-names=1_16x7&width=2048"],
+    },
+    trims: [
+      { name: "Premiere", like: "Premiere", powertrain: "gas", engine: "3.0L twin-turbo V6", hp: 400, mpg: 20, drive: ["RWD", "AWD"], seats: ["6c"], wheels: 20,
+        features: ["power_liftgate", "handsfree_liftgate", "roof_rails", "tow_package", "power_mirrors_fold", "air_suspension", "heated_front", "heated_wheel", "memory_seat", "power_3rd", "tri_zone", "big_screen", "premium_audio", "surround_camera", "handsfree_driving", "adaptive_cruise", "blind_spot", "rear_auto_brake"] },
+      { name: "Reserve", like: "Reserve", seats: ["6c", "7b"], wheels: 21, adds: ["panoramic_roof", "leather", "ventilated_front", "ambient_lighting", "wireless_charging", "hud"] },
+      { name: "Black Label", like: "Black Label", drive: ["AWD"], seats: ["6c"], wheels: 22, adds: ["adaptive_headlights", "heated_2nd", "ventilated_2nd", "massage"] },
+    ],
+    notes: "Lincoln's site shows only as-configured prices, so base prices are estimates. Premiere seats are Lincoln Soft Touch (not leather).",
+  },
+
+  "lincoln-navigator": {
+    year: 2027, checked: "2026-12-07",
+    sources: ["https://www.lincoln.com/luxury-suvs/navigator/2027/models/premiere", "https://www.lincoln.com/luxury-suvs/navigator/2027/models/reserve", "https://www.lincoln.com/luxury-suvs/navigator/2027/models/black-label"],
+    dims: { length: 210.0, clearance: 9.2, legroom3: 36.5, cargo3: 22.9, cargo2: 69.9, cargoMax: 107.0 },
+    warranty: [4, 6],
+    colors: ["Nocturnal Blue Metallic", "Bronze Fire Tinted Clearcoat", "Gray Mist Metallic Tri-Coat", "Infinite Black Metallic", "Pristine White Metallic Tri-Coat", "Starlight Gray", "Chroma Caviar Dark Gray Metallic", "Frosted Fig"],
+    images: {
+      exterior: ["https://www.assets.lincoln.com/adobe/assets/urn:aaid:aem:808302f0-ebcf-4fcb-89f6-a2e9adf39941/as/25_LCN_NAV_67151_ADOBE_RGB_FLAT.webp?max-quality=75&crop-names=1_16x9&width=1920", "https://www.assets.lincoln.com/adobe/assets/urn:aaid:aem:09f6550f-5073-46fc-b1f9-926101bc01df/as/_S5A4806_profile_1r_V5.webp?max-quality=75&crop-names=1_21x9&width=1920"],
+      interior: ["https://www.assets.lincoln.com/adobe/assets/urn:aaid:aem:8905bf76-9eda-4d3b-aed0-1ab5428d0955/as/27_LCN_NAV_70654_INT.webp?max-quality=75&crop-names=1_16x7&width=2048"],
+    },
+    trims: [
+      { name: "Premiere", like: "Premiere", powertrain: "gas", engine: "3.5L twin-turbo V6", hp: 440, mpg: 18, tow: 8700, drive: ["RWD", "4WD"], seats: ["7c", "8b"], wheels: 22,
+        features: ["power_liftgate", "handsfree_liftgate", "roof_rails", "tow_package", "power_mirrors_fold", "running_boards", "air_suspension", "adaptive_headlights", "heated_front", "heated_2nd", "massage", "heated_wheel", "memory_seat", "power_3rd", "tri_zone", "ambient_lighting", "wireless_charging", "big_screen", "premium_audio", "surround_camera", "handsfree_driving", "adaptive_cruise", "blind_spot", "rear_auto_brake"] },
+      { name: "Reserve", like: "Premiere", msrpEst: 108000, adds: ["panoramic_roof", "leather", "ventilated_front"] },
+      { name: "Black Label", like: "Black Label", seats: ["7c"] },
+    ],
+    notes: "Base prices are estimates (Lincoln shows only as-configured prices). Towing is 8,700 lbs 4x4 with the heavy-duty tow package (6,200 lbs 4x2). The extended Navigator L adds about 12 in of length and much more cargo room.",
+  },
+
+  "ford-expedition": {
+    year: 2027, checked: "2026-12-07",
+    sources: ["https://www.ford.com/suvs/expedition/2027/models/", "https://www.ford.com/suvs/expedition/2027/models/active", "https://www.ford.com/suvs/expedition/2027/models/platinum", "https://www.ford.com/suvs/expedition/2027/models/tremor", "https://www.ford.com/suvs/expedition/2027/models/king-ranch"],
+    dims: { length: 209.9, cargo3: 22.9, cargo2: 69.9, cargoMax: 108.5 },
+    colors: ["Agate Black Metallic", "Bronze Fire Metallic Tinted Clearcoat", "Dark Matter Gray Metallic", "Glacier Gray Metallic Tri-coat", "Nocturnal Blue Metallic", "Star White Metallic Tri-coat", "Marsh Gray", "Blue Ember Metallic"],
+    images: {
+      exterior: ["https://www.assets.ford.com/adobe/assets/urn:aaid:aem:39a06782-e5ce-4a0d-8909-d936e3d9b564/as/27_expedition_MDP_01_active_desktop_V2.webp?max-quality=75&crop-names=1_21x9&width=2048", "https://www.assets.ford.com/adobe/assets/urn:aaid:aem:cab55a8f-a63d-476a-9295-d59bb9e4a804/as/27_expedition_mdp_bb_trem_desktop.webp?max-quality=75&crop-names=21x9&width=2048"],
+      interior: ["https://www.assets.ford.com/adobe/assets/urn:aaid:aem:e26dc979-f172-41cb-a26f-51f15c8c76c6/as/2027_Expedition_KingRanch_INT_A01.webp?max-quality=75&crop-names=1_3x4&width=1280"],
+    },
+    trims: [
+      { name: "Active", like: "Active", powertrain: "gas", engine: "3.5L EcoBoost V6", hp: 400, tow: 9600, drive: ["RWD", "4WD"], seats: ["8b", "7c"], wheels: 18,
+        features: ["power_liftgate", "roof_rails", "tow_package", "running_boards", "power_3rd", "tri_zone", "big_screen", "surround_camera", "adaptive_cruise", "blind_spot"] },
+      { name: "Platinum", like: "Platinum", seats: ["7c", "8b"], wheels: 20,
+        adds: ["leather", "heated_front", "ventilated_front", "heated_2nd", "heated_wheel", "ambient_lighting", "premium_audio", "handsfree_driving"] },
+      { name: "Tremor", like: "Tremor", engine: "3.5L EcoBoost V6 High-Output", hp: 440, tow: 9300, drive: ["4WD"], wheels: 18, removes: ["ambient_lighting"], adds: ["panoramic_roof", "offroad"] },
+      { name: "King Ranch", base: "Platinum", like: "Platinum", msrpEst: 86000, seats: ["7c"], wheels: 22, adds: ["panoramic_roof", "wireless_charging"] },
+    ],
+    notes: "Ford's site shows only as-configured prices, so base prices are estimates; MPG isn't listed either. Towing figures are 4x4 maximums with the heavy-duty tow package. The extended Expedition MAX adds about 12 in of length and 123 cu ft max cargo.",
+  },
 };
