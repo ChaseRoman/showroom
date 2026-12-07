@@ -206,3 +206,26 @@ dialog#detail::backdrop { background: rgba(10, 14, 20, .55); }
   .cards { grid-template-columns: 1fr; }
   .stats { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* ---- Showroom additions ---- */
+.brand { font-size: 19px; letter-spacing: -.01em; display: flex; align-items: center; gap: 10px; }
+.brand .cat { font-size: 13px; font-weight: 600; color: var(--muted); background: var(--surface-2); padding: 2px 9px; border-radius: 10px; }
+.brand .cat select { border: 0; background: transparent; font-weight: 600; padding: 0; }
+sup.est { color: var(--nice); font-weight: 800; font-size: 11px; margin-left: 2px; cursor: help; }
+.badge { display: inline-block; font-size: 10.5px; font-weight: 700; padding: 0 6px; border-radius: 8px; margin-left: 4px; vertical-align: 1px; }
+.badge.ok { background: var(--good-soft); color: var(--good); }
+.badge.est { background: var(--nice-soft); color: var(--nice); }
+.card .hero { margin: -14px -16px 2px; height: 180px; overflow: hidden; border-radius: var(--radius) var(--radius) 0 0; background: var(--surface-2); cursor: pointer; }
+.card .hero img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.gallery { display: flex; gap: 8px; overflow-x: auto; margin: 14px 0 4px; padding-bottom: 4px; scroll-snap-type: x mandatory; }
+.gallery a { position: relative; flex: 0 0 auto; scroll-snap-align: start; }
+.gallery img { height: 200px; width: auto; max-width: 420px; object-fit: cover; border-radius: 10px; display: block; background: var(--surface-2); }
+.gallery span { position: absolute; left: 8px; bottom: 8px; background: rgba(0,0,0,.6); color: #fff; font-size: 11px; padding: 1px 7px; border-radius: 8px; }
+.credit { margin: 0 0 8px; }
+.datasrc { margin: 10px 0; padding: 9px 12px; border-radius: 10px; font-size: 13.5px; }
+.datasrc.ok { background: var(--good-soft); }
+.datasrc.est { background: var(--nice-soft); }
+.datasrc details { margin-top: 4px; }
+.datasrc summary { cursor: pointer; font-size: 12.5px; color: var(--muted); }
+.datasrc ul { margin: 4px 0 0; padding-left: 18px; font-size: 12.5px; word-break: break-all; }
+.badge.part { background: var(--accent-soft); color: var(--accent); }

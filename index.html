@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>3-Row SUV Builder</title>
-  <meta name="description" content="Personal comparison tool for shopping 3-row SUVs.">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚙</text></svg>">
+  <title>Showroom</title>
+  <meta name="description" content="Showroom: a personal car-shopping builder and comparison tool.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚘</text></svg>">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="topbar">
-    <div class="brand">🚙 <span>3-Row SUV Builder</span></div>
+    <div class="brand">Showroom <span class="cat" id="catLabel"></span></div>
     <nav class="tabs" role="tablist">
       <button class="tab active" data-view="build" role="tab">Build</button>
       <button class="tab" data-view="compare" role="tab">Compare <span class="count" id="compareCount">0</span></button>
@@ -98,14 +98,16 @@
   </main>
 
   <footer class="footer">
-    <p>Specs and prices are approximate (data updated <span id="updated"></span>). Check with the manufacturer or dealer before you buy.
-      Edit <code>data/vehicles.js</code> to fix or add vehicles.</p>
+    <p><b id="dataStatus"></b>. Values marked <sup class="est">≈</sup> are estimates. Prices are MSRP incl. destination and change often, so confirm with the dealer before you buy.
+      Photos and specs belong to their manufacturers. Data updated <span id="updated"></span>.</p>
   </footer>
 
   <dialog id="detail"><div id="detailBody"></div></dialog>
   <div id="toast" class="toast" hidden></div>
 
-  <script src="data/vehicles.js"></script>
+  <!-- Categories: each adds itself to SHOWROOM_CATEGORIES. Add new ones here. -->
+  <script src="data/suv-3row/base.js"></script>
+  <script src="data/suv-3row/official.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

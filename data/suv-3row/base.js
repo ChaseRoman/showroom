@@ -1,9 +1,10 @@
 /*
- * 3-Row SUV data
+ * 3-Row SUV category: BASELINE ESTIMATES
  * ---------------------------------------------------------------------------
- * Figures are approximate, compiled from manufacturer specs for the current
- * model year. Prices are base MSRP incl. destination for the trim and change
- * often. Always verify with the manufacturer / dealer before deciding.
+ * These are rough estimates used as a fallback. Anything confirmed on a
+ * manufacturer website lives in official.js and overrides these values; the
+ * site marks every value that still comes from this file with "≈".
+ * Prices here are MSRP incl. destination.
  *
  * HOW TRIMS WORK
  *   Each trim inherits everything from the trim listed before it (or from the
@@ -24,8 +25,12 @@
 
 const SAFETY = ["adaptive_cruise", "blind_spot", "rear_auto_brake"];
 
-window.SUV_DATA = {
+window.SHOWROOM_CATEGORIES = window.SHOWROOM_CATEGORIES || [];
+window.SHOWROOM_CATEGORIES.push({
+  id: "suv-3row",
+  label: "3-Row SUVs",
   updated: "December 2026",
+  segments: { mainstream: "Mainstream", luxury: "Luxury", fullsize: "Full-size" },
 
   featureGroups: [
     {
@@ -723,4 +728,4 @@ window.SUV_DATA = {
       ],
     },
   ],
-};
+});
