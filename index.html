@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>3-Row SUV Builder</title>
+  <meta name="description" content="Personal comparison tool for shopping 3-row SUVs.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚙</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">🚙 <span>3-Row SUV Builder</span></div>
+    <nav class="tabs" role="tablist">
+      <button class="tab active" data-view="build" role="tab">Build</button>
+      <button class="tab" data-view="compare" role="tab">Compare <span class="count" id="compareCount">0</span></button>
+      <button class="tab" data-view="browse" role="tab">All vehicles</button>
+      <button class="tab" data-view="mylist" role="tab">My list <span class="count" id="listCount">0</span></button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- BUILD -->
+    <section class="view active" id="view-build">
+      <div class="build-layout">
+        <aside class="panel" id="filterPanel">
+          <div class="panel-head">
+            <h2>Your build</h2>
+            <div class="panel-actions">
+              <button class="btn ghost small" id="shareBtn" title="Copy a link to this build">Share</button>
+              <button class="btn ghost small" id="resetBtn">Reset</button>
+            </div>
+          </div>
+          <p class="legend">
+            Tap a feature once for <span class="pill nice">Nice to have</span>, twice for
+            <span class="pill must">Must have</span>, a third time to clear.
+            Sliders and chips are must-haves.
+          </p>
+          <div id="filters"></div>
+        </aside>
+
+        <div class="results">
+          <div class="results-head">
+            <button class="btn small mobile-only" id="toggleFilters">Edit build</button>
+            <div id="summary" class="summary"></div>
+            <label class="sort">Sort
+              <select id="sortSel">
+                <option value="match">Best match</option>
+                <option value="price">Lowest price</option>
+                <option value="total">Lowest price + fuel</option>
+                <option value="legroom3">Most 3rd-row legroom</option>
+                <option value="cargo3">Most cargo behind 3rd row</option>
+                <option value="cargoMax">Most total cargo</option>
+                <option value="tow">Highest towing</option>
+                <option value="efficiency">Lowest fuel / energy cost</option>
+                <option value="reliability">Best est. reliability</option>
+                <option value="hp">Most horsepower</option>
+              </select>
+            </label>
+          </div>
+          <div id="activeChips" class="active-chips"></div>
+          <div id="matches" class="cards"></div>
+          <div id="nearWrap"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPARE -->
+    <section class="view" id="view-compare">
+      <div class="view-head">
+        <h2>Side by side</h2>
+        <label class="check"><input type="checkbox" id="diffOnly"> Only show differences</label>
+        <button class="btn ghost small" id="clearCompare">Clear all</button>
+      </div>
+      <div id="compareBody"></div>
+    </section>
+
+    <!-- BROWSE -->
+    <section class="view" id="view-browse">
+      <div class="view-head">
+        <h2>Every vehicle &amp; trim</h2>
+        <input type="search" id="browseSearch" placeholder="Search make, model, trim…">
+        <label class="check"><input type="checkbox" id="browseMatchOnly"> Only trims that meet my must-haves</label>
+      </div>
+      <div class="table-wrap"><table class="data" id="browseTable"></table></div>
+    </section>
+
+    <!-- MY LIST -->
+    <section class="view" id="view-mylist">
+      <div class="view-head">
+        <h2>Favorites &amp; notes</h2>
+        <button class="btn ghost small" id="exportNotes">Export</button>
+        <label class="btn ghost small file-btn">Import<input type="file" id="importNotes" accept="application/json" hidden></label>
+      </div>
+      <p class="muted small">Notes are saved in this browser only. Use Export / Import to move them between your phone and computer.</p>
+      <div id="myList" class="cards"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Specs and prices are approximate (data updated <span id="updated"></span>). Check with the manufacturer or dealer before you buy.
+      Edit <code>data/vehicles.js</code> to fix or add vehicles.</p>
+  </footer>
+
+  <dialog id="detail"><div id="detailBody"></div></dialog>
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="data/vehicles.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
